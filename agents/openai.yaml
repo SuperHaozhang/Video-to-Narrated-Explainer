@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频解说成片"
+  short_description: "把原始演示视频转成解说文档、讲师稿、配音字幕成片。"
+  default_prompt: "Use $video-to-narrated-explainer to turn my raw demo video into an explanation document, instructor narration script, TTS voiceover, subtitles, and a narrated MP4."
